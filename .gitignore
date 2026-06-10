@@ -1,0 +1,23 @@
+# Дистрибутив Битрикс
+docker/www/
+
+# Загрузки Битрикса (кроме нашего XML)
+upload/iblock/
+upload/main/
+upload/tmp/
+upload/*.jpg
+upload/*.gif
+upload/*.png
+upload/.htaccess
+
+# Логи импорта
+upload/1c_import/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
